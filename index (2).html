@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roshan Bashir — Accounting & Economics Professional</title>
+<meta name="description" content="Roshan Bashir — MPAC Candidate at Seattle University, Albers Genevieve Fellow, published economist, IRS-certified VITA tax preparer, and CPA candidate.">
+<meta property="og:title" content="Roshan Bashir — Accounting & Economics Professional">
+<meta property="og:description" content="MPAC Candidate at Seattle University | Published Researcher | VITA Tax Preparer | CPA Candidate">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0e0f0f;
+  --ink2: #2a2d2e;
+  --muted: #6b7280;
+  --faint: #f4f1eb;
+  --cream: #faf8f3;
+  --gold: #b08d4a;
+  --gold2: #d4a853;
+  --rule: #e2ddd4;
+  --white: #ffffff;
+  --navy: #1a2744;
+  --teal: #1e5f6b;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ── CURSOR ──────────────────────────────────────────────── */
+.cursor {
+  width: 8px; height: 8px;
+  background: var(--gold);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.15s ease;
+  transform: translate(-50%, -50%);
+}
+
+/* ── NAV ─────────────────────────────────────────────────── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 1.25rem 3rem;
+  display: flex; justify-content: space-between; align-items: center;
+  background: rgba(250,248,243,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--rule);
+}
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.nav-links { display: flex; gap: 2.5rem; list-style: none; }
+.nav-links a {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold); }
+
+/* ── HERO ────────────────────────────────────────────────── */
+#hero {
+  min-height: 100vh;
+  display: flex; align-items: center;
+  padding: 7rem 3rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 75% 40%, rgba(176,141,74,0.07) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 20% 70%, rgba(30,95,107,0.05) 0%, transparent 70%);
+}
+.hero-grid-lines {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(176,141,74,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(176,141,74,0.06) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.hero-inner {
+  position: relative; z-index: 1;
+  max-width: 1200px; margin: 0 auto; width: 100%;
+}
+.hero-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+  display: flex; align-items: center; gap: 0.75rem;
+}
+.hero-label::before {
+  content: '';
+  display: block; width: 32px; height: 1px;
+  background: var(--gold);
+}
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 300;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 1.5rem;
+}
+h1 em {
+  font-style: italic;
+  color: var(--gold);
+}
+.hero-tagline {
+  font-size: 1.15rem;
+  font-weight: 300;
+  color: var(--ink2);
+  max-width: 580px;
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+}
+.hero-pills {
+  display: flex; flex-wrap: wrap; gap: 0.6rem;
+  margin-bottom: 3rem;
+}
+.pill {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  color: var(--ink2);
+  background: var(--white);
+}
+.pill.accent {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(176,141,74,0.05);
+}
+.hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn-primary {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.85rem 2rem;
+  background: var(--ink);
+  color: var(--cream);
+  border: none; cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  display: inline-block;
+}
+.btn-primary:hover { background: var(--navy); transform: translateY(-1px); }
+.btn-outline {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.85rem 2rem;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s;
+  display: inline-block;
+}
+.btn-outline:hover { background: var(--ink); color: var(--cream); }
+.hero-stats {
+  position: absolute; right: 0; bottom: 3rem;
+  display: flex; flex-direction: column; gap: 1.5rem;
+  align-items: flex-end;
+}
+.stat-item { text-align: right; }
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: var(--ink);
+  line-height: 1;
+}
+.stat-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ── SECTIONS ────────────────────────────────────────────── */
+section { padding: 6rem 3rem; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+.section-header {
+  display: flex; align-items: baseline; gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+.section-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.rule { height: 1px; background: var(--rule); flex: 1; }
+
+/* ── ABOUT ───────────────────────────────────────────────── */
+#about { background: var(--white); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+.about-text p {
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.9;
+  color: var(--ink2);
+  margin-bottom: 1.25rem;
+}
+.about-text p strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+.about-aside { display: flex; flex-direction: column; gap: 1.5rem; }
+.aside-card {
+  border: 1px solid var(--rule);
+  padding: 1.5rem;
+  background: var(--faint);
+}
+.aside-card-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+.aside-card-value {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+/* ── EDUCATION ───────────────────────────────────────────── */
+#education { background: var(--cream); }
+.edu-timeline { display: flex; flex-direction: column; gap: 0; }
+.edu-item {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2.5rem;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--rule);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.edu-item.visible { opacity: 1; transform: translateY(0); }
+.edu-meta { padding-top: 0.15rem; }
+.edu-year {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 0.4rem;
+}
+.edu-badge {
+  display: inline-block;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  background: var(--gold);
+  color: var(--white);
+}
+.edu-degree {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+  line-height: 1.3;
+}
+.edu-school {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink2);
+  margin-bottom: 0.75rem;
+}
+.edu-detail {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.edu-detail span {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+/* ── EXPERIENCE ──────────────────────────────────────────── */
+#experience { background: var(--faint); }
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5px;
+  background: var(--rule);
+}
+.exp-card {
+  background: var(--white);
+  padding: 2rem;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.exp-card.visible { opacity: 1; transform: translateY(0); }
+.exp-card:hover { background: var(--faint); }
+.exp-date {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+}
+.exp-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+  line-height: 1.3;
+}
+.exp-org {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--teal);
+  margin-bottom: 1rem;
+}
+.exp-desc {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+/* ── PUBLICATIONS ────────────────────────────────────────── */
+#publications { background: var(--navy); }
+#publications h2 { color: var(--cream); }
+#publications .section-num { color: var(--gold2); }
+#publications .rule { background: rgba(255,255,255,0.12); }
+.pub-list { display: flex; flex-direction: column; gap: 1px; }
+.pub-item {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 2rem 2.5rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2rem;
+  align-items: start;
+  transition: background 0.2s;
+}
+.pub-item:hover { background: rgba(255,255,255,0.07); }
+.pub-year {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem;
+  font-weight: 300;
+  color: var(--gold2);
+  line-height: 1;
+  min-width: 60px;
+}
+.pub-journal {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 0.5rem;
+}
+.pub-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--cream);
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+.pub-authors {
+  font-size: 0.83rem;
+  color: rgba(255,255,255,0.45);
+}
+.pub-citation {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--gold2);
+  margin-top: 0.5rem;
+  opacity: 0.7;
+}
+
+/* ── SKILLS ──────────────────────────────────────────────── */
+#skills { background: var(--white); }
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+.skill-group {}
+.skill-group-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+.skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.skill-tag {
+  font-size: 0.82rem;
+  padding: 0.3rem 0.7rem;
+  background: var(--faint);
+  color: var(--ink2);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+}
+
+/* ── LEADERSHIP ──────────────────────────────────────────── */
+#leadership { background: var(--cream); }
+.lead-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.lead-item {
+  padding: 1.75rem;
+  border: 1px solid var(--rule);
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.lead-item::before {
+  content: '';
+  position: absolute; top: 0; left: 0;
+  width: 3px; height: 0;
+  background: var(--gold);
+  transition: height 0.3s ease;
+}
+.lead-item:hover::before { height: 100%; }
+.lead-item:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+.lead-role {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.lead-org {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--teal);
+  margin-bottom: 0.5rem;
+}
+.lead-period {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+/* ── CERTIFICATIONS ──────────────────────────────────────── */
+#certifications { background: var(--faint); }
+.cert-row {
+  display: flex; flex-wrap: wrap; gap: 1rem;
+}
+.cert-card {
+  flex: 1; min-width: 220px;
+  padding: 1.5rem;
+  background: var(--white);
+  border: 1px solid var(--rule);
+  display: flex; flex-direction: column; gap: 0.4rem;
+}
+.cert-status {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.cert-status.active { color: #2a7a4f; }
+.cert-status.progress { color: var(--gold); }
+.cert-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  color: var(--ink);
+  font-weight: 400;
+}
+.cert-issuer {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ── CURRENTLY SEEKING ───────────────────────────────────── */
+#seeking {
+  background: var(--ink);
+  padding: 5rem 3rem;
+}
+.seeking-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+.seeking-headline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  color: var(--cream);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.seeking-sub {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.8;
+}
+.seeking-list { display: flex; flex-direction: column; gap: 1rem; }
+.seek-item {
+  display: flex; align-items: start; gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.03);
+}
+.seek-arrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--gold2);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+.seek-text {}
+.seek-role {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--cream);
+  margin-bottom: 0.2rem;
+}
+.seek-detail {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.35);
+}
+
+/* ── CONTACT ─────────────────────────────────────────────── */
+#contact { background: var(--cream); }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+.contact-intro {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--ink2);
+  margin-bottom: 2rem;
+}
+.contact-links { display: flex; flex-direction: column; gap: 1rem; }
+.contact-link {
+  display: flex; align-items: center; gap: 1rem;
+  text-decoration: none;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--rule);
+  background: var(--white);
+  transition: border-color 0.2s, background 0.2s;
+}
+.contact-link:hover { border-color: var(--gold); background: rgba(176,141,74,0.04); }
+.contact-link-icon {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  min-width: 70px;
+}
+.contact-link-val {
+  font-size: 0.9rem;
+  color: var(--ink2);
+}
+
+/* ── FOOTER ──────────────────────────────────────────────── */
+footer {
+  padding: 2rem 3rem;
+  background: var(--ink);
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 1rem;
+}
+.footer-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: rgba(255,255,255,0.5);
+}
+.footer-copy {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.25);
+}
+
+/* ── SCROLL ANIMATIONS ───────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── RESPONSIVE ──────────────────────────────────────────── */
+@media (max-width: 900px) {
+  nav { padding: 1rem 1.5rem; }
+  .nav-links { gap: 1.5rem; }
+  section { padding: 4rem 1.5rem; }
+  #hero { padding: 6rem 1.5rem 3rem; }
+  .about-grid, .contact-grid, .seeking-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+  .edu-item { grid-template-columns: 1fr; gap: 0.5rem; }
+  .hero-stats { position: static; flex-direction: row; flex-wrap: wrap; gap: 2rem; margin-top: 3rem; }
+  h1 { font-size: 3rem; }
+}
+@media (max-width: 600px) {
+  .nav-links { display: none; }
+  h1 { font-size: 2.5rem; }
+  .pub-item { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">Roshan Bashir</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#publications">Research</a></li>
+    <li><a href="#seeking">Opportunities</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="hero-inner">
+    <div class="hero-label">Accounting · Economics · Public Policy</div>
+    <h1>Roshan<br><em>Bashir</em></h1>
+    <p class="hero-tagline">MPAC Candidate at Seattle University · Albers Genevieve Fellow · Published Economist · IRS-Certified VITA Tax Preparer · CPA Candidate</p>
+    <div class="hero-pills">
+      <span class="pill accent">CPT / OPT Eligible</span>
+      <span class="pill">Seattle, WA</span>
+      <span class="pill">Tax & Audit</span>
+      <span class="pill">Financial Analysis</span>
+      <span class="pill">Policy Research</span>
+      <span class="pill">Spring 2027 Graduate</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="mailto:roshanbashir@gmail.com" class="btn-primary">Get in Touch</a>
+      <a href="https://www.linkedin.com/in/roshanbashir" target="_blank" class="btn-outline">LinkedIn Profile</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">2</div>
+        <div class="stat-label">Peer-Reviewed<br>Publications</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">40+</div>
+        <div class="stat-label">Countries in<br>Thesis Research</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">3.56</div>
+        <div class="stat-label">MSc GPA<br>Gold Medalist</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">01 —</span>
+      <h2>About</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I am a research-driven accounting and economics professional pursuing a <strong>Master of Professional Accounting (MPAC)</strong> at Seattle University's Albers School of Business and Economics, where I hold the <strong>Albers Genevieve Fellowship</strong> for academic excellence and serve as a Research Assistant conducting econometric analysis for faculty research.</p>
+        <p>My background sits at a rare intersection: I hold an <strong>MPhil in Economics</strong> with a published thesis on macroeconomic policy and inclusive economic growth, an <strong>MSc in Economics</strong> where I graduated Gold Medalist — first in my cohort — and am completing graduate accounting coursework that includes Federal Income Tax, Auditing, Intermediate Accounting I & II, and Not-for-Profit Accounting.</p>
+        <p>This year I serve as an <strong>IRS-certified VITA Volunteer Tax Preparer</strong> with United Way of King County, preparing federal and state returns for underserved community members in the Seattle region. This work grounds my academic and policy interests in the financial realities of the people those systems are meant to serve.</p>
+        <p>I am pursuing <strong>CPA licensure</strong> and a career at the intersection of tax practice, financial analysis, and public interest work — building toward roles where rigorous accounting knowledge and policy literacy reinforce each other.</p>
+      </div>
+      <div class="about-aside reveal">
+        <div class="aside-card">
+          <div class="aside-card-label">Current Institution</div>
+          <div class="aside-card-value">Seattle University<br>Albers School of Business<br>and Economics</div>
+        </div>
+        <div class="aside-card">
+          <div class="aside-card-label">Fellowship</div>
+          <div class="aside-card-value">Albers Genevieve Fellow<br>Academic Excellence Award</div>
+        </div>
+        <div class="aside-card">
+          <div class="aside-card-label">Work Authorization</div>
+          <div class="aside-card-value">CPT eligible — Summer 2026<br>OPT eligible — Fall 2027</div>
+        </div>
+        <div class="aside-card">
+          <div class="aside-card-label">Location</div>
+          <div class="aside-card-value">Seattle, Washington<br>Open to nationwide opportunities</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">02 —</span>
+      <h2>Education</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="edu-timeline">
+
+      <div class="edu-item">
+        <div class="edu-meta">
+          <div class="edu-year">2025 — 2027</div>
+          <div class="edu-badge">Current</div>
+        </div>
+        <div>
+          <div class="edu-degree">Master of Professional Accounting</div>
+          <div class="edu-school">Seattle University — Albers School of Business and Economics</div>
+          <div class="edu-detail">
+            <span>Albers Genevieve Fellow</span>
+            <span>Research Assistant</span>
+            <span>IRS VITA Certified</span><br>
+            Coursework: Federal Income Tax · Intermediate Accounting I & II · Auditing · Not-for-Profit Accounting
+          </div>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-meta">
+          <div class="edu-year">2023 — 2025</div>
+          <div class="edu-badge">Published</div>
+        </div>
+        <div>
+          <div class="edu-degree">MPhil in Economics</div>
+          <div class="edu-school">Bahauddin Zakariya University, Multan, Pakistan</div>
+          <div class="edu-detail">
+            <span>GPA: 3.37</span><br>
+            Thesis: <em>Macroeconomic Policies and Inclusive Economic Growth in BRI Countries</em><br>
+            Published in Contemporary Journal of Social Science Review, Vol. 3(2), 2025
+          </div>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-meta">
+          <div class="edu-year">2020 — 2022</div>
+          <div class="edu-badge">Gold Medal</div>
+        </div>
+        <div>
+          <div class="edu-degree">MSc in Economics</div>
+          <div class="edu-school">Bahauddin Zakariya University, Multan, Pakistan</div>
+          <div class="edu-detail">
+            <span>GPA: 3.56</span>
+            <span>1st in Cohort</span>
+            <span>Gold Medalist</span><br>
+            Econometrics · Mathematical Economics · International Finance · Money & Banking · Monetary Economics
+          </div>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-meta">
+          <div class="edu-year">2018 — 2020</div>
+        </div>
+        <div>
+          <div class="edu-degree">Bachelor of Arts — Economics</div>
+          <div class="edu-school">University of Sargodha, Pakistan</div>
+          <div class="edu-detail">Foundation in microeconomics, macroeconomics, and economic theory</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">03 —</span>
+      <h2>Experience</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="exp-grid">
+
+      <div class="exp-card">
+        <div class="exp-date">Jan 2026 — Present</div>
+        <div class="exp-title">VITA Volunteer Tax Preparer</div>
+        <div class="exp-org">United Way of King County · Seattle, WA</div>
+        <div class="exp-desc">IRS-certified preparer of federal and state income tax returns for low-to-moderate income families. Applies current IRC provisions including EITC, Child Tax Credit, Schedule C, and 1099 income. Works under IRS quality review standards.</div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-date">Sep 2025 — Present</div>
+        <div class="exp-title">Research Assistant</div>
+        <div class="exp-org">Albers School of Business and Economics, Seattle University</div>
+        <div class="exp-desc">Conducts quantitative financial data analysis using STATA and advanced Excel for faculty-led research in accounting, finance, and sustainable governance. Produces analytical outputs supporting peer-reviewed publications.</div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-date">Sep 2020 — Present</div>
+        <div class="exp-title">Chapter Director</div>
+        <div class="exp-org">Startup Grind Multan · Google for Entrepreneurs</div>
+        <div class="exp-desc">Leads South Punjab's chapter of the world's largest startup community (600+ cities). Manages events, mentor recruitment, and ecosystem strategy serving 100+ regional founders and entrepreneurs.</div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-date">May 2024 — May 2025</div>
+        <div class="exp-title">Teaching Assistant</div>
+        <div class="exp-org">School of Economics, Bahauddin Zakariya University</div>
+        <div class="exp-desc">Tutored undergraduate students in econometrics, quantitative methods, and financial analysis. Coordinated editorial operations of the Pakistan Journal of Social Sciences, managing manuscript tracking and quarterly publication workflow.</div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-date">Dec 2019 — May 2022</div>
+        <div class="exp-title">Accountant</div>
+        <div class="exp-org">KSM Foods & Beverages Limited · Multan, Pakistan</div>
+        <div class="exp-desc">Prepared IFRS-compliant financial statements including P&L, balance sheet, and cash flow reports. Managed tax filings with Federal Board of Revenue, executed payroll reconciliations, and supported external audit preparation.</div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-date">Jul — Oct 2021</div>
+        <div class="exp-title">Financial Literacy Intern</div>
+        <div class="exp-org">State Bank of Pakistan (NIBAF)</div>
+        <div class="exp-desc">Supported National Financial Literacy Program promoting financial inclusion and digital banking awareness. Built institutional partnerships with student organizations across Pakistan.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">04 —</span>
+      <h2>Research</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="pub-list reveal">
+
+      <div class="pub-item">
+        <div class="pub-year">2025</div>
+        <div>
+          <div class="pub-journal">Contemporary Journal of Social Science Review · Vol. 3(2), pp. 39–61</div>
+          <div class="pub-title">Macroeconomic Policies and Inclusive Economic Growth in BRI Countries</div>
+          <div class="pub-authors">Bashir, R., Tabassum Arshad, A. A., & Sheikh, M. R.</div>
+          <div class="pub-citation">Empirical panel data analysis examining fiscal and monetary policy effects on inclusive economic growth across 40+ Belt and Road Initiative nations. GMM estimation with instrumental variables.</div>
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-year">2023</div>
+        <div>
+          <div class="pub-journal">IRASD Journal of Economics · Vol. 5(2), pp. 441–451</div>
+          <div class="pub-title">The Role of Customization, Security, and Flexibility in Enhancing Trust and Continuance Intentions of Digital Payment Services: Insights from Pakistan</div>
+          <div class="pub-authors">Bashir, R., Sheikh, M. R., Arshad, T., & Asghar, N.</div>
+          <div class="pub-citation">DOI: 10.52131/joe.2023.0502.0138 · Behavioral determinants of user trust and sustained engagement in digital financial platforms.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:2.5rem;" class="reveal">
+      <div class="aside-card-label" style="color:rgba(255,255,255,0.35);font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;margin-bottom:0.75rem;">Peer Review Service</div>
+      <p style="color:rgba(255,255,255,0.5);font-size:0.9rem;line-height:1.8;">Reviewer — <em>Economics, Management and Sustainability (JEMS)</em>, Gold Open Access journal aligned with UN Sustainable Development Goals · sciview.net/index.php/jems</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">05 —</span>
+      <h2>Skills</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-group">
+        <div class="skill-group-label">Tax & Audit</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Tax Compliance</span>
+          <span class="skill-tag">US Taxation</span>
+          <span class="skill-tag">Federal Income Tax</span>
+          <span class="skill-tag">EITC & Credits</span>
+          <span class="skill-tag">Schedule C</span>
+          <span class="skill-tag">Auditing</span>
+          <span class="skill-tag">Internal Controls</span>
+          <span class="skill-tag">IRS e-File</span>
+          <span class="skill-tag">TaxSlayer</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-label">Accounting & Finance</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Financial Reporting</span>
+          <span class="skill-tag">IFRS</span>
+          <span class="skill-tag">US GAAP</span>
+          <span class="skill-tag">Not-for-Profit Accounting</span>
+          <span class="skill-tag">Reconciliation</span>
+          <span class="skill-tag">Budgeting & Forecasting</span>
+          <span class="skill-tag">Variance Analysis</span>
+          <span class="skill-tag">QuickBooks</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-label">Data & Research</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Advanced Excel</span>
+          <span class="skill-tag">STATA</span>
+          <span class="skill-tag">Econometrics</span>
+          <span class="skill-tag">Panel Data Analysis</span>
+          <span class="skill-tag">Power BI</span>
+          <span class="skill-tag">SPSS</span>
+          <span class="skill-tag">Policy Analysis</span>
+          <span class="skill-tag">Peer-Reviewed Publishing</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-label">Professional</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Financial Analysis</span>
+          <span class="skill-tag">Stakeholder Communication</span>
+          <span class="skill-tag">Cross-Cultural Leadership</span>
+          <span class="skill-tag">Microsoft Office Suite</span>
+          <span class="skill-tag">English (Professional)</span>
+          <span class="skill-tag">Urdu (Native)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">06 —</span>
+      <h2>Leadership & Civic Engagement</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="lead-list reveal">
+      <div class="lead-item">
+        <div class="lead-role">Chapter Director</div>
+        <div class="lead-org">Startup Grind Multan — Google for Entrepreneurs</div>
+        <div class="lead-period">Nov 2019 — Present · 600+ cities globally</div>
+      </div>
+      <div class="lead-item">
+        <div class="lead-role">Secretary of Finance & Economy</div>
+        <div class="lead-org">Youth Parliament of Punjab</div>
+        <div class="lead-period">2022 — 2023 · Provincial Government</div>
+      </div>
+      <div class="lead-item">
+        <div class="lead-role">Cabinet Member</div>
+        <div class="lead-org">Federal Youth Parliament of Pakistan</div>
+        <div class="lead-period">2023 — 2025 · National Level</div>
+      </div>
+      <div class="lead-item">
+        <div class="lead-role">Pitch Competition Judge</div>
+        <div class="lead-org">PITB Plan9 Incubation Program</div>
+        <div class="lead-period">2024 · 550+ startups launched</div>
+      </div>
+      <div class="lead-item">
+        <div class="lead-role">Associate Member</div>
+        <div class="lead-org">Institute of Public Accountants (IPA Australia)</div>
+        <div class="lead-period">Aug 2022 — Present</div>
+      </div>
+      <div class="lead-item">
+        <div class="lead-role">Peer Reviewer</div>
+        <div class="lead-org">Economics, Management and Sustainability (JEMS)</div>
+        <div class="lead-period">Dec 2025 — Present · Gold Open Access</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">07 —</span>
+      <h2>Certifications</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cert-row reveal">
+      <div class="cert-card">
+        <div class="cert-status active">● Active</div>
+        <div class="cert-name">IRS VITA Advanced Tax Certification</div>
+        <div class="cert-issuer">Internal Revenue Service · United Way of King County · 2026</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-status progress">◐ In Progress</div>
+        <div class="cert-name">Certified Public Accountant (CPA)</div>
+        <div class="cert-issuer">AICPA · Washington State · Completing credit requirements</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-status progress">◐ In Progress</div>
+        <div class="cert-name">Certified Information Systems Auditor (CISA)</div>
+        <div class="cert-issuer">ISACA · In progress</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-status active">● Active</div>
+        <div class="cert-name">Associate Member — IPA Australia</div>
+        <div class="cert-issuer">Institute of Public Accountants · Since August 2022</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURRENTLY SEEKING -->
+<section id="seeking">
+  <div class="seeking-inner">
+    <div>
+      <div class="seeking-headline">Open to<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold2);">Opportunities</em></div>
+      <p class="seeking-sub">Actively pursuing internship and full-time roles in Tax and Audit. CPT eligible for Summer 2026 internships. OPT eligible for Fall 2027 full-time positions. Open to Big 4, mid-market, and regional accounting firms in Seattle and nationwide.</p>
+    </div>
+    <div class="seeking-list">
+      <div class="seek-item">
+        <div class="seek-arrow">→</div>
+        <div class="seek-text">
+          <div class="seek-role">Tax or Audit Internship</div>
+          <div class="seek-detail">Summer 2026 · CPT Eligible · Seattle / Nationwide</div>
+        </div>
+      </div>
+      <div class="seek-item">
+        <div class="seek-arrow">→</div>
+        <div class="seek-text">
+          <div class="seek-role">Tax or Audit Internship</div>
+          <div class="seek-detail">Winter 2027 · CPT / OPT Eligible · Seattle / Nationwide</div>
+        </div>
+      </div>
+      <div class="seek-item">
+        <div class="seek-arrow">→</div>
+        <div class="seek-text">
+          <div class="seek-role">Tax or Audit Associate — Full Time</div>
+          <div class="seek-detail">Fall / Summer 2027 · OPT Eligible · Big 4 & Mid-Market</div>
+        </div>
+      </div>
+      <div class="seek-item">
+        <div class="seek-arrow">→</div>
+        <div class="seek-text">
+          <div class="seek-role">Policy Fellowship / Research Role</div>
+          <div class="seek-detail">Tax Policy · Financial Inclusion · Public Interest</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">08 —</span>
+      <h2>Contact</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="contact-intro">Let's connect. I welcome conversations with recruiters, researchers, and professionals working at the intersection of accounting, tax policy, and public interest finance.</p>
+        <a href="mailto:roshanbashir@gmail.com" class="btn-primary" style="margin-top:1.5rem;">Send an Email</a>
+      </div>
+      <div class="contact-links reveal">
+        <a href="mailto:roshanbashir@gmail.com" class="contact-link">
+          <span class="contact-link-icon">Email</span>
+          <span class="contact-link-val">roshanbashir@gmail.com</span>
+        </a>
+        <a href="mailto:rbashir@seattleu.edu" class="contact-link">
+          <span class="contact-link-icon">SU Email</span>
+          <span class="contact-link-val">rbashir@seattleu.edu</span>
+        </a>
+        <a href="https://www.linkedin.com/in/roshanbashir" target="_blank" class="contact-link">
+          <span class="contact-link-icon">LinkedIn</span>
+          <span class="contact-link-val">linkedin.com/in/roshanbashir</span>
+        </a>
+        <a href="tel:+12068437865" class="contact-link">
+          <span class="contact-link-icon">Phone</span>
+          <span class="contact-link-val">+1 (206) 843-7865</span>
+        </a>
+        <div class="contact-link" style="cursor:default;">
+          <span class="contact-link-icon">Location</span>
+          <span class="contact-link-val">Seattle, Washington, United States</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-name">Roshan Bashir — MPAC · Seattle University</span>
+  <span class="footer-copy">© 2026 · roshanbashir.github.io</span>
+</footer>
+
+<script>
+// Cursor
+const cursor = document.getElementById('cursor');
+document.addEventListener('mousemove', e => {
+  cursor.style.left = e.clientX + 'px';
+  cursor.style.top = e.clientY + 'px';
+});
+document.addEventListener('mousedown', () => cursor.style.transform = 'translate(-50%,-50%) scale(2.5)');
+document.addEventListener('mouseup', () => cursor.style.transform = 'translate(-50%,-50%) scale(1)');
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal, .edu-item, .exp-card').forEach(el => observer.observe(el));
+
+// Stagger edu items
+document.querySelectorAll('.edu-item').forEach((el, i) => {
+  el.style.transitionDelay = (i * 0.1) + 's';
+});
+document.querySelectorAll('.exp-card').forEach((el, i) => {
+  el.style.transitionDelay = (i * 0.08) + 's';
+});
+
+// Nav active state
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 120) current = s.id;
+  });
+  navLinks.forEach(a => {
+    a.style.color = a.getAttribute('href') === '#' + current ? 'var(--gold)' : '';
+  });
+});
+</script>
+</body>
+</html>
